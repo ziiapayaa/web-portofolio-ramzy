@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "./static/css/main.17b76dc0.css",
+    "main.js": "./static/js/main.c15aa370.js",
+    "static/media/spotify.png": "./static/media/spotify.ca7e23d8150d61d81ec1.png",
+    "static/media/g12.jpeg": "./static/media/g12.682c7f77e6c93e16d882.jpeg",
+    "index.html": "./index.html",
+    "main.17b76dc0.css.map": "./static/css/main.17b76dc0.css.map",
+    "main.c15aa370.js.map": "./static/js/main.c15aa370.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.17b76dc0.css",
+    "static/js/main.c15aa370.js"
+  ]
+}
